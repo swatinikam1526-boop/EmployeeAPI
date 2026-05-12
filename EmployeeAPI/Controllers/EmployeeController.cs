@@ -52,7 +52,7 @@ namespace EmployeeAPI.Controllers
            new SqlParameter("@Department", employee.Department)
 
          };
-
+            // emplyee
             await _context.Database.ExecuteSqlRawAsync("EXEC Sp_UpdateEmployee @EmpId,@EmpName, @Salary, @Department", parameters);
             return Ok("Updated Successfully");
 
